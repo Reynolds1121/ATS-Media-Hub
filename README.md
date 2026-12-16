@@ -102,8 +102,8 @@ This plugin uses the official SCS Telemetry SDK and is intended solely for contr
 
 Use this plugin at your own risk. I cannot guarantee compatibility with future game updates, third-party multiplayer services or other modifications.
 
+I am not responsible for crashes, data loss, account restrictions or other issues resulting from its use. Always review the rules of any multiplayer service you use.
+
 ## AI Assistance
 
 I used AI as a development tool to assist with writing code, debugging, code review and documentation. I made the design decisions and tested the plugin in American Truck Simulator myself.
-
-I am not responsible for crashes, data loss, account restrictions or other issues resulting from its use. Always review the rules of any multiplayer service you use.
