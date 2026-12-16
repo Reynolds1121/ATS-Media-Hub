@@ -11,7 +11,7 @@ Start your music, launch ATS through Steam and drive. The radio opens and closes
 You’ll need the 64-bit Windows version of American Truck Simulator and a music player that supports Windows media controls. I’d start with the Spotify desktop app.
 
 1. Close ATS.
-2. On GitHub, open **Releases** and download **ATS-Media-Hub-v1.0.0-Windows-x64.zip**. Extract the ZIP.
+2. On GitHub, open **Releases** and download **ATS-Media-Hub-v1.1.0-Windows-x64.zip**. Extract the ZIP.
 3. In your Steam library, right-click **American Truck Simulator** and select **Manage → Browse local files**.
 4. Open the **bin** folder, then **win_x64**. Open **plugins** or create it if it’s missing.
 5. Copy **ats_media_hub.dll** into that folder. The path should look like this.
@@ -26,21 +26,40 @@ The plugin loads directly through the [SCS Telemetry SDK](https://modding.scssof
 
 ## Controls
 
-I use an Xbox controller. These shortcuts work with XInput controllers while ATS has focus.
+I use an Xbox controller, but you can also use a keyboard or set up buttons on your steering wheel. The shortcuts work while ATS has focus.
 
-| What you want to do | What to press |
-|---|---|
-| Next song | RB |
-| Previous song | Hold LB, then tap RB |
-| Turn the music down | Hold LB, then press LT |
-| Turn the music up | Hold LB, then press RT |
-| Pin or unpin the radio | F8 |
-| Switch between interior and exterior sound manually | Shift + F8 |
-| Play or pause | Click the amber equalizer in the Windows system tray and select **Play / pause** |
+| Action | Keyboard | Xbox controller |
+|---|---|---|
+| Next song | Ctrl + period | RB |
+| Previous song | Ctrl + comma | LB + RB |
+| Play or pause | Ctrl + slash | Unassigned |
+| Volume up | Ctrl + Shift + period | LB + RT |
+| Volume down | Ctrl + Shift + comma | LB + LT |
+| Pin or unpin the radio | F8 | Unassigned |
+| Switch between interior and exterior sound | Shift + F8 | Unassigned |
 
-Hold a trigger to keep adjusting the volume. If you’re already holding the trigger when you press LB, release the trigger and press it again.
+Hold a volume shortcut to keep adjusting it. On a controller, hold LB before pressing the trigger.
 
-**Try the controls while parked.** ATS still receives those button presses. If you use LT and RT for braking and accelerating, they can still move your truck. Check your bindings first.
+**Try your bindings while parked.** ATS still sees those inputs. If you use LT and RT for braking and accelerating, they can still move your truck.
+
+### Change a keyboard shortcut
+
+1. Click the amber equalizer in the Windows system tray. You may need to click the arrow next to the clock.
+2. Open **Keyboard** and pick an action.
+3. Press the key you want. You can hold Ctrl, Shift or Alt with it.
+
+Press **Esc** to cancel or **Delete** to clear a binding. If a shortcut is already in use by the radio, clear it first. **Keyboard → Restore defaults** puts the original shortcuts back.
+
+### Set up a steering wheel
+
+1. Connect your wheel and make sure Windows recognizes it.
+2. Open the tray menu and go to **Steering wheel → Device**. Select your wheel.
+3. Open **Steering wheel** again and choose an action.
+4. Press the button you want to use. Repeat for each action.
+
+I left the wheel buttons unassigned so you can pick ones you aren’t already using. The plugin reads up to 128 DirectInput buttons on one selected device. Pedals, steering axes and POV hats aren’t used for these bindings. Choose **Device → Off** to disable wheel input without losing your bindings. If you change wheels, check the button numbers or choose **Clear wheel buttons** and start over.
+
+If your wheel is missing, press Win + R and enter `joy.cpl` to check whether Windows sees it. Reopen the tray menu to refresh the list. I’ve tested simulated button inputs and still need feedback from people using physical wheels.
 
 ## Playing Convoy with friends
 
@@ -52,13 +71,13 @@ I haven’t verified hosting and joining a live Convoy with this release yet. Th
 
 ## Make it yours
 
-Click the **amber equalizer** in the Windows system tray. You may need to click the small arrow next to the clock.
+Open the radio’s tray menu to change these settings.
 
 - **Music source** lets you pick a player. If you have Spotify and YouTube open, select Spotify and leave **Wait for preferred player** checked. That keeps the controls on Spotify even when you pause it.
-- **Overlay** lets you choose from four positions and three sizes. Unpin the card if you only want it to pop up when the song changes or you use a shortcut. Long titles and artist names scroll.
+- **Overlay** lets you choose from four positions and three sizes. **Overlay → Opacity** goes from 55% to 100%. I left it at 96% so the song stays readable in bright sunlight. Unpin the card if you only want it to pop up when the song changes or you use a shortcut. Long titles and artist names scroll.
 - **Settings** lets you adjust the cabin effect, turn controller shortcuts off or pause your music when you shut the engine off.
 
-The music gets quieter outside the truck. Inside the cab, the stereo balance shifts as you turn your head. The plugin estimates the camera from the default controls. If it gets out of sync, press **1** or hold **D-pad Up** to return to the cab. If you changed your camera bindings, turn off **Follow camera buttons** and use **Shift + F8**.
+The music gets quieter outside the truck. Inside the cab, the stereo balance shifts as you turn your head. The radio follows the default camera buttons and counts eight views when you tap D-pad Up or press 9. ATS doesn’t tell the plugin which camera is active. If it gets out of sync, press **1** or hold **D-pad Up** to return to the cab. If you changed your camera bindings, turn off **Follow camera buttons** and use **Shift + F8**.
 
 ## If something isn’t working
 
@@ -73,4 +92,14 @@ Close ATS before replacing the DLL. Keep **ats_media_hub.ini** if you want to ke
 
 ## Privacy
 
-The plugin reads playback information and artwork from Windows and uses local truck telemetry. It doesn’t record your music or upload your listening history. Your settings can include your preferred player. If you report a bug, share your ATS version, player and what happened. Please keep your profile and settings files private.
+The plugin reads playback information and artwork from Windows and uses local truck telemetry. It doesn’t record your music or upload your listening history. Your local INI can contain the preferred player, shortcuts and Windows device ID for the wheel you picked. If you report a bug, share your ATS version, player and what happened. Please keep your profile and settings files private.
+
+## Disclaimer
+
+ATS Media Hub is an independent, community-made plugin and is not affiliated with or endorsed by SCS Software or Valve.
+
+This plugin uses the official SCS Telemetry SDK and is intended solely for controlling your local media player. It does not provide gameplay advantages.
+
+Use this plugin at your own risk. I cannot guarantee compatibility with future game updates, third-party multiplayer services or other modifications.
+
+I am not responsible for crashes, data loss, account restrictions or other issues resulting from its use. Always review the rules of any multiplayer service you use.

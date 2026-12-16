@@ -9,3 +9,7 @@ Run `build\tests.exe --stress` to draw 30,000 frames with changing artwork and r
 For a manual test, start a song, launch ATS through Steam and check the overlay with the truck parked. Test next, previous, volume and camera cycling. Check that only the selected player changes. Close ATS and confirm the overlay disappears and the volume returns to the level you selected.
 
 For Convoy, test both hosting and joining with a friend who has no plugin. Repeat with two installations and different tracks. Check each player’s volume and track independently.
+
+## Input checks
+
+Try next, previous, play/pause and volume with default and custom bindings. Verify that Esc cancels, Delete clears, duplicate mappings are rejected and settings survive a restart. Select a DirectInput wheel and bind an unused button. Check single presses, volume repeats and reconnects. Verify that the pedals and steering axis do not trigger radio commands. Start in the cab and tap D-pad Up eight times. Check the last view says Interior, then repeat with keyboard 9. Confirm a long press returns to the cab.
