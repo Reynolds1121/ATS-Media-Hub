@@ -107,3 +107,9 @@ I am not responsible for crashes, data loss, account restrictions or other issue
 ## AI Assistance
 
 I used AI as a development tool to assist with writing code, debugging, code review and documentation. I made the design decisions and tested the plugin in American Truck Simulator myself.
+
+## Support
+
+If you enjoy using ATS Media Hub and want to support my work, you can buy me a coffee.
+
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/rynlds)
