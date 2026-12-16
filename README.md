@@ -32,11 +32,13 @@ I use an Xbox controller, but you can also use a keyboard or set up buttons on y
 |---|---|---|
 | Next song | Ctrl + period | RB |
 | Previous song | Ctrl + comma | LB + RB |
-| Play or pause | Ctrl + slash | Unassigned |
+| Play or pause | Ctrl + slash | LB + A |
 | Volume up | Ctrl + Shift + period | LB + RT |
 | Volume down | Ctrl + Shift + comma | LB + LT |
 | Pin or unpin the radio | F8 | Unassigned |
 | Switch between interior and exterior sound | Shift + F8 | Unassigned |
+
+Hold LB and tap A to play or pause. Holding A only toggles playback once. ATS still receives the button press, so check your Activate binding if both actions trigger.
 
 Hold a volume shortcut to keep adjusting it. On a controller, hold LB before pressing the trigger.
 
@@ -103,13 +105,3 @@ This plugin uses the official SCS Telemetry SDK and is intended solely for contr
 Use this plugin at your own risk. I cannot guarantee compatibility with future game updates, third-party multiplayer services or other modifications.
 
 I am not responsible for crashes, data loss, account restrictions or other issues resulting from its use. Always review the rules of any multiplayer service you use.
-
-## AI Assistance
-
-I used AI as a development tool to assist with writing code, debugging, code review and documentation. I made the design decisions and tested the plugin in American Truck Simulator myself.
-
-## Support
-
-If you enjoy using ATS Media Hub and want to support my work, you can buy me a coffee.
-
-[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/rynlds)
