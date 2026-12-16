@@ -1,0 +1,12 @@
+/bin/
+/build/
+/.vs/
+*.ini
+*.status.txt
+*.log
+*.pdb
+*.obj
+*.dll
+*.exe
+*.zip
+*.user
