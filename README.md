@@ -11,7 +11,7 @@ Start your music, launch ATS through Steam and drive. The radio opens and closes
 You’ll need the 64-bit Windows version of American Truck Simulator and a music player that supports Windows media controls. I’d start with the Spotify desktop app.
 
 1. Close ATS.
-2. On GitHub, open **Releases** and download **ATS-Media-Hub-v1.1.0-Windows-x64.zip**. Extract the ZIP.
+2. On GitHub, open **Releases** and download **ATS-Media-Hub-v1.1.1-Windows-x64.zip**. Extract the ZIP.
 3. In your Steam library, right-click **American Truck Simulator** and select **Manage → Browse local files**.
 4. Open the **bin** folder, then **win_x64**. Open **plugins** or create it if it’s missing.
 5. Copy **ats_media_hub.dll** into that folder. The path should look like this.
