@@ -11,7 +11,7 @@ Start your music, launch ATS through Steam and drive. The radio opens and closes
 You’ll need the 64-bit Windows version of American Truck Simulator and a music player that supports Windows media controls. I’d start with the Spotify desktop app.
 
 1. Close ATS.
-2. On GitHub, open **Releases** and download **ATS-Media-Hub-v1.1.1-Windows-x64.zip**. Extract the ZIP.
+2. On GitHub, open **Releases** and download **ATS-Media-Hub-v1.1.2-Windows-x64.zip**. Extract the ZIP.
 3. In your Steam library, right-click **American Truck Simulator** and select **Manage → Browse local files**.
 4. Open the **bin** folder, then **win_x64**. Open **plugins** or create it if it’s missing.
 5. Copy **ats_media_hub.dll** into that folder. The path should look like this.
@@ -79,6 +79,8 @@ Open the radio’s tray menu to change these settings.
 - **Overlay** lets you choose from four positions and three sizes. **Overlay → Opacity** goes from 55% to 100%. I left it at 96% so the song stays readable in bright sunlight. Unpin the card if you only want it to pop up when the song changes or you use a shortcut. Long titles and artist names scroll.
 - **Settings** lets you adjust the cabin effect, turn controller shortcuts off or pause your music when you shut the engine off.
 
+The radio recognizes both the Next Camera and Interior Camera actions in Steam Input and the simple D-pad Up binding. It checks all four XInput slots for camera changes.
+
 The music gets quieter outside the truck. Inside the cab, the stereo balance shifts as you turn your head. The radio follows the default camera buttons and counts eight views when you tap D-pad Up or press 9. ATS doesn’t tell the plugin which camera is active. If it gets out of sync, press **1** or hold **D-pad Up** to return to the cab. If you changed your camera bindings, turn off **Follow camera buttons** and use **Shift + F8**.
 
 ## If something isn’t working
@@ -87,6 +89,10 @@ The music gets quieter outside the truck. Inside the cab, the stereo balance shi
 - **Wrong song or player?** Pick the player under **Music source**. Some browsers group tabs together. Shared browser volume is off by default because it can change the volume of other tabs.
 - **Skipping works but volume doesn’t?** Make sure your player uses the default Windows playback device. Some players only support certain controls.
 - **Want a muffled exterior sound?** The default effect lowers volume. If you already use VB-Audio CABLE, route only your music app to CABLE Input, keep your speakers as the default output and enable **Virtual cable** under **Settings**. Switch the player back to your speakers before you exit ATS.
+
+### Camera diagnostics
+
+If the radio shows the wrong view, press **1** while driving, tap **D-pad Up** once, then open **Settings > Camera diagnostics** from the radio tray icon. The counts show which Steam Input, XInput and keyboard events the radio received since launch. Take a screenshot before closing ATS if you report a problem.
 
 ## Updates and removal
 
