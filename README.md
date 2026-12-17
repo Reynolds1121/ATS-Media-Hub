@@ -2,7 +2,7 @@
 
 I made this because I got tired of having to Alt+Tab out of American Truck Simulator every time I wanted to control my movie, youtube video, skip a song or adjust volume (and I wanted an immersive in-game radio based on anything I'm listening to).
 
-Start your music, launch ATS through Steam and drive. The radio opens and closes with the game. You only need one DLL. There’s no separate app or Media Hub Bridge to run.
+Start your music, movie, youtube video etc, launch ATS through Steam and drive. The radio opens and closes with the game. You only need one DLL. There’s no separate app or Media Hub Bridge to run.
 
 ![ATS Media Hub showing a song above the playback bar](Preview-compact.png)
 
